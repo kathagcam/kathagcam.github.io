@@ -2,7 +2,7 @@
 
 ### Quality & AI Engineer 
 
-An enterprise-grade, high-performance portfolio showcasing 10+ years of experience scaling distributed QE teams.
+An enterprise-grade, high-performance portfolio showcasing 11+ years of experience scaling distributed QE teams.
 
 ---
 
@@ -16,7 +16,7 @@ An enterprise-grade, high-performance portfolio showcasing 10+ years of experien
 | Layer | Technology |
 | :--- | :--- |
 | **Frontend** | Semantic HTML5, CSS3 (Custom Properties) |
-| **Icons & Branding** | Iconify API (SVG Service), Lucide Icons |
+| **Icons & Branding** | Self-hosted SVGs from Lucide (ISC) and Simple Icons (CC0) |
 
 ---
 
@@ -26,6 +26,7 @@ An enterprise-grade, high-performance portfolio showcasing 10+ years of experien
 ├── index.html          # Semantic HTML5 Structure
 ├── style.css           # Design Tokens & Layout Architecture
 ├── assets/
+│   ├── icons/          # Self-hosted SVG icons (no third-party icon API)
 │   └── images/         # Local assets & Optimized Favicons
 └── README.md           # Documentation
 ```

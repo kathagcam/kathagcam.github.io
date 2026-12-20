@@ -4,10 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Katherine Aguilar | Quality & AI Engineer</title>
+    <meta name="description" content="Katherine Aguilar, AI Quality Automation Engineer. 11+ years in quality engineering at Salesforce, CreditIQ and Cars.com, now building test strategy, evals and guardrails for AI systems.">
+    <meta property="og:title" content="Katherine Aguilar | Quality & AI Engineer">
+    <meta property="og:description" content="Quality engineering for the AI era: test strategy, evals, guardrails and agentic systems.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kathagcam.github.io/">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="/assets/images/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
     <link rel="shortcut icon" href="/assets/images/favicon.ico" />
@@ -15,223 +20,381 @@
 <body>
 
     <header class="header">
-        <div class="logo">KA <span class="logo-tagline">| Quality & AI Engineer</span></div>
-        <button class="nav-toggle" aria-label="Toggle navigation">
+        <a href="#home" class="logo">KA <span class="logo-tagline">| Quality & AI Engineer</span></a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
             <span class="hamburger"></span>
         </button>
         <nav class="navigation">
             <ul>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#mentory">AI Mentory</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
             </ul>
         </nav>
     </header>
-    
+
     <main>
+        <!-- ============ HERO ============ -->
         <section class="hero-split" id="home">
             <div class="hero-main-text">
-                <h1 class="hero-title-one-line">
-                    Let’s architect the future of <span class="text-gradient">Quality & AI</span> together.
+                <p class="eyebrow"><span class="status-dot"></span> AI Quality Automation Engineer</p>
+                <h1 class="hero-title">
+                    Quality Engineering, Rebuilt for the <span class="text-gradient">AI era</span>.
                 </h1>
                 <p class="subtitle">
-                    10+ years scaling distributed QE teams at enterprise leaders like 
-                    <strong>Salesforce</strong>, <strong>SalesforceIQ</strong>, and <strong>Cars.com</strong>. 
-                </p>                
+                    11+ years leading quality at <strong>Salesforce</strong>, <strong>CreditIQ</strong> and
+                    <strong>Cars.com</strong>. Today I design test strategy, evals and guardrails for AI systems,
+                    and I build agentic tools on my own time to stay ahead of what's next.
+                </p>
                 <div class="hero-cta">
-                    <a href="#projects" class="cta-button">View Work</a>
+                    <a href="#work" class="cta-button">View Work</a>
                     <a href="#contact" class="btn-secondary-hero">Contact Me</a>
                 </div>
             </div>
-            
-            <div class="hero-experience-badge">
-                <div class="badge-item">
-                    <span class="badge-number">10+</span>
-                    <span class="badge-label">Years Experience</span>
+
+            <aside class="hero-panel" aria-label="Highlights">
+                <div class="panel-stat">
+                    <span class="badge-number">11+</span>
+                    <span class="badge-label">Years in Quality Engineering</span>
                 </div>
-                <div class="badge-item company-logo">
-                    <img src="https://api.iconify.design/simple-icons:salesforce.svg" alt="Salesforce">
-                    <span class="badge-company">Salesforce</span>
+                <div class="panel-award">
+                    <img src="assets/icons/lucide-trophy.svg" alt="" width="28" height="28">
+                    <div>
+                        <span class="award-title">Codecademy Contest Winner</span>
+                        <span class="award-sub">International Contest · Voto Inteligente</span>
+                    </div>
                 </div>
-                <div class="badge-item company-logo">
-                    <img src="https://api.iconify.design/mdi:graph-outline.svg" alt="SalesforceIQ">
-                    <span class="badge-company">SalesforceIQ</span>
+                <div class="panel-companies">
+                    <span class="badge-label">Where I've built quality</span>
+                    <ul class="company-list">
+                        <li>Salesforce</li>
+                        <li>Cars.com</li>
+                        <li>CreditIQ</li>
+                        <li>Atmosera</li>
+                    </ul>
                 </div>
-                <div class="badge-item company-logo">
-                    <img src="https://api.iconify.design/mdi:store-settings.svg" alt="Cars Commerce">
-                    <span class="badge-company">Cars.com</span>
+            </aside>
+        </section>
+
+        <!-- ============ NOW ============ -->
+        <section class="now-strip" aria-label="What I'm doing now">
+            <div class="now-item">
+                <img src="assets/icons/lucide-gauge.svg" alt="" width="22" height="22">
+                <p><strong>Shipping</strong> a Quality Console that turns test results into a release decision.</p>
+            </div>
+            <div class="now-item">
+                <img src="assets/icons/lucide-bot.svg" alt="" width="22" height="22">
+                <p><strong>Building</strong> multi-agent systems with MCP and evals.</p>
+            </div>
+            <div class="now-item">
+                <img src="assets/icons/lucide-graduation-cap.svg" alt="" width="22" height="22">
+                <p><strong>Teaching</strong> practical, responsible AI through AI Mentory.</p>
+            </div>
+        </section>
+
+        <!-- ============ WORK ============ -->
+        <section id="work" class="projects-container reveal">
+            <h2 class="section-title">Featured Work</h2>
+            <p class="section-lede">From agentic systems after hours to release gating at work: I build the system around the model, because that's where reliability comes from.</p>
+
+            <!-- Featured 1: Multi-agent system -->
+            <article class="feature-card feature-reverse">
+                <div class="feature-body">
+                    <span class="kicker">Personal R&amp;D · Confidential</span>
+                    <h3>Trustworthy Multi-Agent Document Analysis</h3>
+                    <p>A multi-agent system for analyzing complex documents, designed around one question: not "how good are its answers?" but "how do I know when to trust them?"</p>
+                    <ul class="feature-list">
+                        <li><strong>Multi-agent orchestration:</strong> specialized subagents with their own prompts, tools, skills and memory, chained with a single self-correction pass</li>
+                        <li><strong>Least-privilege MCP tools:</strong> a local, read-only MCP server with a permission profile per role</li>
+                        <li><strong>Verification decoupled from generation:</strong> a deterministic check confirms every quote verbatim, and an independent verifier agent grades each claim</li>
+                        <li><strong>Guardrail hooks:</strong> policies allow, block or ask a human before any side effect, and flag sensitive data as the agent writes</li>
+                        <li><strong>Evals with seeded errors:</strong> fake citations, false premises and prompt injections tagged with canary words</li>
+                    </ul>
+                    <div class="tags">
+                        <span class="tag">MCP</span><span class="tag">Python</span><span class="tag">Evals</span><span class="tag">Human-in-the-loop</span><span class="tag">Hybrid Search</span>
+                    </div>
+                    <p class="private-note">Built for a confidential use: architecture only, code and data are private.</p>
+                </div>
+
+                <div class="feature-visual agent-mock" aria-hidden="true">
+                    <div class="layer layer-guard"><span>Guardrail hooks</span><small>allow · block · ask a human</small></div>
+                    <div class="layer-agents">
+                        <div class="agent">Analyst</div>
+                        <div class="agent">Researcher</div>
+                        <div class="agent">Verifier</div>
+                        <div class="agent">Privacy</div>
+                    </div>
+                    <div class="layer"><span>Read-only MCP server</span><small>least privilege per role</small></div>
+                    <div class="layer layer-check"><span>Citation check</span><small>verbatim or blocked</small></div>
+                    <div class="layer"><span>Evals with seeded errors</span><small>canary words · false premises</small></div>
+                </div>
+            </article>
+
+            <!-- Featured 2: Quality Console -->
+            <article class="feature-card">
+                <div class="feature-body">
+                    <h3>Quality Console</h3>
+                    <p>A unified quality console for a healthcare referral and scheduling platform. It merges API and E2E results into one page that tells product and leadership whether a release can ship, and tells QA exactly where to look.</p>
+                    <ul class="feature-list">
+                        <li><strong>Release Readiness Score</strong> (0–100) that weighs failures, not-run tests, critical-path gaps and flaky signals</li>
+                        <li><strong>Automatic gating:</strong> Ship, Ship with caveats or Do not ship</li>
+                        <li><strong>Risk board</strong> with ranked risks and the next three actions</li>
+                        <li><strong>Capability map</strong> showing critical-path coverage, plus failure-signature clustering for triage</li>
+                        <li>Fed by Playwright E2E and API business-metric suites in TypeScript, with stability runs to catch flakiness</li>
+                    </ul>
+                    <div class="tags">
+                        <span class="tag">Playwright</span><span class="tag">TypeScript</span><span class="tag">API Testing</span><span class="tag">Release Gating</span><span class="tag">Azure DevOps</span><span class="tag">SQL</span>
+                    </div>
+                    <p class="private-note">Client work: code and data are private.</p>
+                </div>
+
+                <div class="feature-visual console-mock" aria-hidden="true">
+                    <div class="mock-top">
+                        <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+                        <span class="mock-title">Quality Console</span>
+                    </div>
+                    <div class="mock-hero">
+                        <div class="ring">
+                            <svg viewBox="0 0 120 120"><circle class="ring-track" cx="60" cy="60" r="52"/><circle class="ring-value" cx="60" cy="60" r="52" stroke-dasharray="287.5 326.7"/></svg>
+                            <span>88</span>
+                        </div>
+                        <div class="mock-kpis">
+                            <span class="pill pill-amber">Ship with caveats</span>
+                            <div class="kpi-row"><span>Confidence</span><b>High</b></div>
+                            <div class="kpi-row"><span>Coverage</span><b>94%</b></div>
+                            <div class="kpi-row"><span>Flaky signals</span><b>1</b></div>
+                        </div>
+                    </div>
+                    <div class="mock-risks">
+                        <div class="risk"><span class="sev sev-high">High</span> Critical path not run: appointment scheduling</div>
+                        <div class="risk"><span class="sev sev-med">Med</span> Retry pattern on notification flow</div>
+                        <div class="risk"><span class="sev sev-low">Low</span> Slow login assertion</div>
+                    </div>
+                    <span class="mock-caption">Illustrative data</span>
+                </div>
+            </article>
+
+            <!-- Project grid -->
+            <div class="project-gallery">
+                <article class="project-card award-card">
+                    <div class="card-head">
+                        <img src="assets/icons/lucide-vote.svg" alt="" width="28" height="28">
+                        <span class="award-ribbon">🏆 Codecademy Contest Winner</span>
+                    </div>
+                    <h3>Voto Inteligente CR</h3>
+                    <p>An AI civic-transparency assistant that lets voters "talk" to official government plans. A RAG pipeline grounds every answer in the source PDFs, with page-level citations and guardrails against hallucination.</p>
+                    <div class="tags"><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Gemini</span></div>
+                    <div class="project-links">
+                        <a href="https://kathagcam-cr-electoral-2026.hf.space" class="project-link" target="_blank" rel="noopener">Live Demo →</a>
+                        <a href="https://huggingface.co/spaces/kathagcam/cr-electoral-2026/tree/main" class="project-link" target="_blank" rel="noopener">View Code →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-head">
+                        <img src="assets/icons/simple-icons-playwright.svg" alt="" width="28" height="28">
+                    </div>
+                    <h3>E2E Quality for AI Applications</h3>
+                    <p>An automation framework that tests a RAG application end to end: Playwright and TypeScript with the Page Object Model, validating answers, sources and UI behavior of an LLM product.</p>
+                    <div class="tags"><span class="tag">Playwright</span><span class="tag">TypeScript</span><span class="tag">POM</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/kathagcam/voto-cr-qa/blob/main/README.md" class="project-link" target="_blank" rel="noopener">View Code →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="card-head">
+                        <img src="assets/icons/lucide-line-chart.svg" alt="" width="28" height="28">
+                    </div>
+                    <h3>Personal Finance Intelligence</h3>
+                    <p>Turns bank and credit-card PDF statements into insight: ML transaction categorization, anomaly detection and spending forecasts, served by a localhost-only FastAPI backend and a React dashboard.</p>
+                    <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">FastAPI</span><span class="tag">React</span></div>
+                    <p class="private-note">Personal project: code is private.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ AI MENTORY ============ -->
+        <section id="mentory" class="mentory-section reveal">
+            <div class="mentory-inner">
+                <div class="mentory-text">
+                    <h2 class="section-title">Giving Back</h2>
+                    <h3 class="mentory-title">AI Mentory</h3>
+                    <p>An initiative I founded to help people and organizations use artificial intelligence safely, responsibly and with confidence. I design and deliver talks and hands-on training adapted to each audience, from public institutions to teenagers.</p>
+                    <div class="mentory-orgs">
+                        <span class="badge-label">Organizations and groups trained</span>
+                        <ul class="org-list">
+                            <li><strong>Ministerio de Educación Pública</strong><span>MEP</span></li>
+                            <li><strong>INCOFER</strong><span>Instituto Costarricense de Ferrocarriles</span></li>
+                            <li><strong>Hospital San Juan de Dios</strong><span>Youth group</span></li>
+                            <li><strong>High school students</strong></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mentory-topics">
+                    <span class="badge-label">Training topics</span>
+                    <div class="mentory-cards">
+                        <div class="mentory-card">
+                            <img src="assets/icons/lucide-shield-check.svg" alt="" width="26" height="26">
+                            <h4>Safe use of AI at work</h4>
+                            <p>Protecting personal and confidential data.</p>
+                        </div>
+                        <div class="mentory-card">
+                            <img src="assets/icons/lucide-triangle-alert.svg" alt="" width="26" height="26">
+                            <h4>Recognizing AI mistakes</h4>
+                            <p>Spotting made-up answers, errors and risks.</p>
+                        </div>
+                        <div class="mentory-card">
+                            <img src="assets/icons/lucide-sparkles.svg" alt="" width="26" height="26">
+                            <h4>Practical, everyday AI</h4>
+                            <p>Using AI tools day to day to work smarter.</p>
+                        </div>
+                        <div class="mentory-card">
+                            <img src="assets/icons/lucide-graduation-cap.svg" alt="" width="26" height="26">
+                            <h4>Responsible AI habits</h4>
+                            <p>For students and young people, so they use these tools well and think critically about them.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="skills" class="skills-container">
-            <h2 class="section-title">Core Expertise</h2>
+        <!-- ============ EXPERIENCE ============ -->
+        <section id="experience" class="experience-section reveal">
+            <h2 class="section-title">Experience</h2>
+            <ol class="timeline">
+                <li>
+                    <span class="tl-date">2026 — Present</span>
+                    <div class="tl-body">
+                        <h3>AI Quality Automation Engineer · <span>Atmosera</span></h3>
+                        <p>Quality strategy and delivery for a healthcare referral and scheduling platform: Playwright and API automation, the Quality Console, and UI prototypes that align stakeholders before engineering builds.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="tl-date">2021 — 2025</span>
+                    <div class="tl-body">
+                        <h3>Quality Engineering Manager · <span>Cars Commerce</span></h3>
+                        <p>Led distributed QA and automation teams across the U.S. Owned release validation across products and wrote the test strategy for an agentic AI initiative: scope, acceptance criteria and triage workflows.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="tl-date">2018 — 2021</span>
+                    <div class="tl-body">
+                        <h3>Quality Engineering Manager · <span>CreditIQ</span> <em>(acquired by Cars Commerce)</em></h3>
+                        <p>Built a quality culture from the ground up and a TypeScript automation framework that accelerated regression testing.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="tl-date">2015 — 2018</span>
+                    <div class="tl-body">
+                        <h3>Quality Lead · <span>Salesforce</span></h3>
+                        <p>Led manual and automation teams and designed automated strategies for backend services, integrated into development workflows.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="tl-date">2013 — 2015</span>
+                    <div class="tl-body">
+                        <h3>Quality Assurance Engineer · <span>Avantica</span></h3>
+                        <p>Automation frameworks for web and mobile with Selenium, Appium, Java and JavaScript.</p>
+                    </div>
+                </li>
+            </ol>
+            <div class="education">
+                <div class="edu-item"><span class="badge-label">Learning</span><p>Agentic AI Bootcamp · Codecademy</p></div>
+                <div class="edu-item"><span class="badge-label">Master's</span><p>Project Management · ULACIT</p></div>
+                <div class="edu-item"><span class="badge-label">Bachelor's</span><p>Systems Engineering · Universidad Fidélitas</p></div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS ============ -->
+        <section id="skills" class="skills-container reveal">
+            <h2 class="section-title">Toolbox</h2>
             <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>AI Engineering</h3>
+                    <div class="skill-icons-grid">
+                        <div class="skill-icon"><img src="assets/icons/lucide-plug.svg" alt=""><span>MCP</span></div>
+                        <div class="skill-icon"><img src="assets/icons/lucide-network.svg" alt=""><span>Multi-agent systems</span></div>
+                        <div class="skill-icon"><img src="assets/icons/lucide-flask-conical.svg" alt=""><span>LLM Evals</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-langchain.svg" alt=""><span>LangChain / RAG</span></div>
+                        <div class="skill-icon"><img src="assets/icons/lucide-database.svg" alt=""><span>ChromaDB</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-huggingface.svg" alt=""><span>Hugging Face</span></div>
+                    </div>
+                </div>
                 <div class="skill-category">
                     <h3>Quality Engineering</h3>
                     <div class="skill-icons-grid">
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:playwright.svg?color=%23007BFF" alt="Playwright">
-                            <span>Playwright</span>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:cypress.svg?color=%23007BFF" alt="Cypress">
-                            <span>Cypress</span>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:appium.svg?color=%23007BFF" alt="Appium">
-                            <span>Appium</span>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:postman.svg?color=%23007BFF" alt="Postman">
-                            <span>Postman</span>
-                        </div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-playwright.svg" alt=""><span>Playwright</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-cypress.svg" alt=""><span>Cypress</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-selenium.svg" alt=""><span>Selenium</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-appium.svg" alt=""><span>Appium</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-postman.svg" alt=""><span>API Testing</span></div>
+                        <div class="skill-icon"><img src="assets/icons/lucide-git-branch.svg" alt=""><span>CI/CD</span></div>
                     </div>
                 </div>
-        
                 <div class="skill-category">
-                    <h3>AI & Development</h3>
+                    <h3>Languages &amp; Platforms</h3>
                     <div class="skill-icons-grid">
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:typescript.svg?color=%23007BFF" alt="TS">
-                            <span>TypeScript</span>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:javascript.svg?color=%23007BFF" alt="JS">
-                            <span>JavaScript</span>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:python.svg?color=%23007BFF" alt="Python">
-                            <span>Python</span>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/lucide:database.svg?color=%23007BFF" alt="ChromaDB">
-                            <span>ChromaDB</span>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:langchain.svg?color=%23007BFF" alt="LangChain">
-                            <span>LangChain</span>
-                        </div>
-                        <div class="skill-icon">
-                            <img src="https://api.iconify.design/simple-icons:huggingface.svg?color=%23007BFF" alt="HF">
-                            <span>Hugging Face</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects-container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="project-gallery">
-                <div class="project-card">
-                    <div class="image-container">
-                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800" alt="AI Project">
-                    </div>
-                    <div class="project-content">
-                        <h3>AI-Powered Electoral Analysis</h3>
-                        <p>A specialized AI assistant designed to increase voter transparency using natural language and RAG architectures.</p>
-                        <div class="project-links">
-                            <a href="https://kathagcam-cr-electoral-2026.hf.space" class="project-link" target="_blank">Live Demo</a>
-                            <a href="https://huggingface.co/spaces/kathagcam/cr-electoral-2026/tree/main" class="project-link" target="_blank">View Code</a>
-                        </div>
-                        <div class="tags"><span class="tag">RAG</span><span class="tag">LangChain</span></div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="image-container">
-                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=800" alt="QA Project">
-                    </div>
-                    <div class="project-content">
-                        <h3>E2E QE for AI Applications</h3>
-                        <p>Robust automation framework using Playwright and TypeScript to validate RAG-based systems via POM architecture.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/kathagcam/voto-cr-qa/blob/main/README.md" class="project-link" target="_blank">View Code</a>
-                        </div>
-                        <div class="tags"><span class="tag">Playwright</span><span class="tag">TypeScript</span></div>
-                    </div>
-                </div>
-            
-                <div class="project-card">
-                    <div class="image-container">
-                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&q=80&w=800" alt="Web Portfolio Design">
-                    </div>
-                    <div class="project-content">
-                        <h3>Engineer Brand Architecture</h3>
-                        <p>A high-performance personal brand site designed to showcase senior-level engineering leadership and AI expertise.</p>
-                        <div class="project-links">
-                            <a href="#" class="project-link">You Are Here</a>
-                            <a href="https://github.com/kathagcam/kathagcam.github.io/blob/main/README.md" class="project-link" target="_blank">View Code</a>
-                        </div>
-                        <div class="tags">
-                            <span class="tag">Semantic HTML</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">UI/UX</span>
-                        </div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-typescript.svg" alt=""><span>TypeScript</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-python.svg" alt=""><span>Python</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-javascript.svg" alt=""><span>JavaScript</span></div>
+                        <div class="skill-icon"><img src="assets/icons/lucide-table.svg" alt=""><span>SQL</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-react.svg" alt=""><span>React</span></div>
+                        <div class="skill-icon"><img src="assets/icons/simple-icons-fastapi.svg" alt=""><span>FastAPI</span></div>
+                        <div class="skill-icon"><img src="assets/icons/lucide-cloud.svg" alt=""><span>Azure DevOps</span></div>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- ============ CONTACT ============ -->
     <section id="contact" class="contact-section">
-        <div class="contact-container">
+        <div class="contact-container reveal">
             <h2 class="section-title">Get In Touch</h2>
-            <h3>Let’s architect the future of <br><span class="text-gradient">Quality & AI</span> together.</h3>            <div class="contact-buttons">
-                <a href="https://www.linkedin.com/in/katherine-aguilar-4749b481/" target="_blank" class="btn-primary">LinkedIn</a>
+            <h3>Let's architect the future of <br><span class="text-gradient">Quality &amp; AI</span> together.</h3>
+            <div class="contact-buttons">
+                <a href="https://www.linkedin.com/in/katherine-aguilar-4749b481/" target="_blank" rel="noopener" class="btn-primary">LinkedIn</a>
+                <a href="https://github.com/kathagcam" target="_blank" rel="noopener" class="btn-secondary">GitHub</a>
                 <a href="mailto:kathagcam@gmail.com" class="btn-secondary">Send an Email</a>
             </div>
         </div>
     </section>
-    
+
     <footer class="footer-minimal">
         <div class="footer-content">
-            <p>&copy; 2026 Katherine Aguilar | Quality & AI Engineer</p>
+            <p>&copy; 2026 Katherine Aguilar | Quality &amp; AI Engineer</p>
         </div>
     </footer>
 
     <script>
-        // Selects sections to animate as the user scrolls
-        const sections = document.querySelectorAll('.skills-container, .projects-container, .contact-container');
-        
-        const observerOptions = {
-            threshold: 0.15 // Triggers when 15% of the section is visible
-        };
-    
+        /* --- Reveal sections on scroll --- */
+        const revealEls = document.querySelectorAll('.reveal');
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
                 }
             });
-        }, observerOptions);
-    
-        sections.forEach(section => observer.observe(section));
-    
-        /* --- MOBILE NAVIGATION LOGIC --- */
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => observer.observe(el));
+
+        /* --- Mobile navigation --- */
         const navToggle = document.querySelector('.nav-toggle');
         const navigation = document.querySelector('.navigation');
-    
-        // Toggle Menu Open/Close
-        navToggle?.addEventListener('click', () => {
-            // 'nav-open' on navigation slides the menu in
-            // 'nav-open' on navToggle animates the hamburger into an 'X'
-            navigation.classList.toggle('nav-open');
-            navToggle.classList.toggle('nav-open');
-            
-            // Prevent background scrolling when menu is open
-            document.body.style.overflow = navigation.classList.contains('nav-open') ? 'hidden' : '';
-        });
-    
-        // Close menu automatically when a user clicks a link
-        document.querySelectorAll('.navigation a').forEach(link => {
-            link.addEventListener('click', () => {
-                navigation.classList.remove('nav-open');
-                navToggle.classList.remove('nav-open');
-                document.body.style.overflow = ''; // Restore scrolling
-            });
-        });
+
+        const setMenu = (open) => {
+            navigation.classList.toggle('nav-open', open);
+            navToggle.classList.toggle('nav-open', open);
+            navToggle.setAttribute('aria-expanded', String(open));
+            document.body.style.overflow = open ? 'hidden' : '';
+        };
+
+        navToggle?.addEventListener('click', () => setMenu(!navigation.classList.contains('nav-open')));
+        document.querySelectorAll('.navigation a').forEach(link => link.addEventListener('click', () => setMenu(false)));
     </script>
 
 </body>
